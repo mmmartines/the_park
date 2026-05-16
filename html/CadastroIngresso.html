@@ -1,0 +1,20 @@
+<h1>Cadastro de Ingressos</h1>
+			<form id="formulario" action="ControllerIngresso.php" method="POST">
+			<table>
+			<tr>
+				<td class="campo"><span>Tipo de Ingresso:</span></td> 
+				<td><input type="text" name="tipo_ingresso" class="required"/></td>
+			</tr>
+			<tr>
+				<td class="campo"><span>Valor:</span></td> 
+				<td><input type="text" name="valor_ingresso" class="required"/></td>
+			</tr>
+			<tr>
+			<td><input type="submit" value="Cadastrar"><input type="reset" value="Limpar">
+			<input type="hidden" name="acao" value="cadastrar"></td>
+			
+			</tr>
+			</table>
+			</form>
+
+			<a href="../ADM/telaADM.php"><input type="submit" value="Voltar"></a>

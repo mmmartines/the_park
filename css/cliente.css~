@@ -1,0 +1,20 @@
+#menuCliente{
+	padding-top:10px;
+	padding-bottom:20px;
+	background: #627d4d; /* Old browsers */
+background: -moz-linear-gradient(top, #627d4d 8%, #627d4d 8%, #1f3b08 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, left bottom, color-stop(8%,#627d4d), color-stop(8%,#627d4d), color-stop(100%,#1f3b08)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(top, #627d4d 8%,#627d4d 8%,#1f3b08 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(top, #627d4d 8%,#627d4d 8%,#1f3b08 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(top, #627d4d 8%,#627d4d 8%,#1f3b08 100%); /* IE10+ */
+background: linear-gradient(to bottom, #627d4d 8%,#627d4d 8%,#1f3b08 100%); /* W3C */
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#627d4d', endColorstr='#1f3b08',GradientType=0 ); /* IE6-9 */
+	border-radius:5px;
+	height:20px;
+}
+
+.linhaCli{
+	margin-left:100px;
+	margin-right:50px;
+	float:left;
+}

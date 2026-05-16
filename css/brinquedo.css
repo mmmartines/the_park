@@ -1,0 +1,46 @@
+#rbri{
+background:#E864FF;
+float:left;
+margin-bottom:20px;
+margin-left:20px;
+}
+
+#menuBrinquedo{
+padding-top:10px;
+padding-bottom:20px;
+background: -moz-linear-gradient(top, rgba(173,0,221,0.65) 0%, rgba(3,0,4,0.65) 98%, rgba(0,0,0,0) 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,rgba(173,0,221,0.65)), color-stop(98%,rgba(3,0,4,0.65)), color-stop(100%,rgba(0,0,0,0))); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(top, rgba(173,0,221,0.65) 0%,rgba(3,0,4,0.65) 98%,rgba(0,0,0,0) 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(top, rgba(173,0,221,0.65) 0%,rgba(3,0,4,0.65) 98%,rgba(0,0,0,0) 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(top, rgba(173,0,221,0.65) 0%,rgba(3,0,4,0.65) 98%,rgba(0,0,0,0) 100%); /* IE10+ */
+background: linear-gradient(to bottom, rgba(173,0,221,0.65) 0%,rgba(3,0,4,0.65) 98%,rgba(0,0,0,0) 100%); /* W3C */
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#a6ad00dd', endColorstr='#00000000',GradientType=0 ); /* IE6-9 */
+border-radius:5px;
+margin:auto;
+}
+
+.photo{
+	width:220px;
+	height:270px;
+	
+}
+
+.letrinhas{
+font-weight:bold;
+color:black;
+text-align:center;
+}
+
+.fotinhas{
+width:30px;
+height:30px;
+}
+
+#formularioBrinquedo{
+	margin-left:30%;
+	margin-top:60px;
+}
+
+#resultadoBrinquedo{
+margin-top:50px;
+}

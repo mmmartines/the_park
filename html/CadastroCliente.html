@@ -1,0 +1,45 @@
+<h1>Cadastro de Clientes</h1>
+			<form id="formulario" action="ControllerClienteUnico.php" method="POST">
+			<p color="black">(*) Campos Obrigatórios</p>			
+			<table>
+			<tr>
+				<td class="campo"><span>Nome*:</span></td> 
+				<td><input type="text" name="nome_cliente" class="required"/></td>
+			</tr>
+			<tr>
+				<td class="campo"><span>Data de Nascimento*:</span></td> 
+				<td><input type="text" name="data_nasc_cliente" id="data"class="required"/></td>
+			</tr>
+			<tr>
+				<td class="campo"><span>RG*:</span></td> 
+				<td><input type="text" name="rg_cliente" id="rg" maxlength="15"class="required"/></td>
+			</tr>
+			<tr>
+				<td class="campo"><span>CPF*:</span></td> 
+				<td><input type="text" name="cpf_cliente" id="cpf"class="required"/></td>
+			</tr>
+			<tr>
+				<td class="campo"><span>Telefone:</span></td> 
+				<td><input type="text" name="telefone_cliente" id="telefone" class="required "/></td>
+			</tr>
+			<tr>
+				<td class="campo"><span>Digite um email*:</span></td> 
+				<td><input type="text" name="email_cliente" class="required email"/></td>
+			</tr>
+			<tr>
+				<td class="campo"><span>Digite uma senha*:</span></td> 
+			<td><input type="password" name="senha_cliente" id="senhaa"></td>
+			</tr>
+			<tr>
+				<td class="campo"><span>Confirme a senha*:</span></td> 
+				<td><input type="password" name="confirme_cliente" /></td>
+			</tr>
+			<tr>
+			<td><input type="submit" value="Cadastrar"><input type="reset" value="Limpar">
+			<input type="hidden" name="acao" value="cadastrar"></td>
+			</tr>
+			</table>
+			</form>
+
+			<a href="telaLogin.php"><input type="submit" value="Voltar"></a>
+
